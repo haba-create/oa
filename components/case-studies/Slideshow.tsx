@@ -44,7 +44,8 @@ export default function Slideshow({ label, itemLabel, items, mediaType }: Slides
             muted
             playsInline
             controls
-            preload="auto"
+            preload="metadata"
+            poster={items[active].replace("/work/", "/work/posters/").replace(/\.mp4$/, ".jpg")}
             onEnded={next}
           >
             <source src={items[active]} type="video/mp4" />
